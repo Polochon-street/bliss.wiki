@@ -55,6 +55,6 @@ with bl_song(myfullpath) as b:
     pass
 </pre>
 
-The python - test folder contains examples showing how to use the library:
+The python/examples folder contains examples showing how to use the library:
 
  - https://github.com/Polochon-street/bliss/tree/master/python/examples
