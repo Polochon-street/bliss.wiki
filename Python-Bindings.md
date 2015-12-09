@@ -57,4 +57,4 @@ with bl_song(myfullpath) as b:
 
 The python - test folder contains examples showing how to use the library:
 
- - https://github.com/Polochon-street/bliss/tree/master/python/test
+ - https://github.com/Polochon-street/bliss/tree/master/python/examples
